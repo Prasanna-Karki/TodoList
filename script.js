@@ -117,14 +117,10 @@ function insert()
     tasks.forEach(task=>console.log(task))
     text.value="";
     taskNumberr();
-    allfilter();
-}
-
-function allfilter(){
-    allFilter.style.backgroundColor="#111827";
-    allFilter.style.color="white"
     showTask();
 }
+
+
 
 taskBtn.addEventListener('click',insert)
 clearBtn.addEventListener('click',()=>
@@ -138,4 +134,3 @@ clearBtn.addEventListener('click',()=>
         countComplete=0;
         completedTask.innerHTML=("Completed : "+countComplete);
     })
-allFilter.addEventListener('click',allfilter)
